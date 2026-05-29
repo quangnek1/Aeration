@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="EPPlus" />
+		<PackageReference Include="Hangfire" />
+		<PackageReference Include="Hangfire.SqlServer" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Folder Include="BackgroundJobs\" />
+		<Folder Include="Services\Email\" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\..\..\BuildingBlocks\Common.Logging\Common.Logging.csproj" />
+	  <ProjectReference Include="..\AerationSterilize.Application\AerationSterilize.Application.csproj" />
+	</ItemGroup>
+
+</Project>

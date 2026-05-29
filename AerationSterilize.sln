@@ -1,0 +1,125 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution items", "Solution items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+		global.json = global.json
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5B83D300-E0C1-4F26-A330-56C610C45909}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{A7BA3D97-D78F-4265-BB26-492098F66598}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deploy", "deploy", "{F2DA36A4-3EB6-4D41-86B7-4AB817C20366}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{3898A256-9267-48F5-A339-B1219FF2A0E1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{DBFCCC6C-4BCC-479F-A3F3-F8D71E649D57}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "AerationSterilize", "AerationSterilize", "{EB04B11D-731E-496F-9175-EC41AD3D0F55}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common.Logging", "src\BuildingBlocks\Common.Logging\Common.Logging.csproj", "{723FECEE-79D1-49AB-ABDA-0248507C6B34}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AerationSterilize.API", "src\Services\AerationSterilize\AerationSterilize.API\AerationSterilize.API.csproj", "{CE4F54D5-F988-4FCA-95A4-6BF3BBE74AAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AerationSterilize.Domain", "src\Services\AerationSterilize\AerationSterilize.Domain\AerationSterilize.Domain.csproj", "{948D47F5-9C85-4B46-9B3D-59F4D466C6A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AerationSterilize.Infrastructure", "src\Services\AerationSterilize\AerationSterilize.Infrastructure\AerationSterilize.Infrastructure.csproj", "{8EDE24F7-9F3A-4304-B7A5-1CA760A918DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AerationSterilize.Application", "src\Services\AerationSterilize\AerationSterilize.Application\AerationSterilize.Application.csproj", "{C5BAB86D-B88A-47CC-9FAD-D8EDF2BD5D9D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AerationSterilize.Persistence", "src\Services\AerationSterilize\AerationSterilize.Persistence\AerationSterilize.Persistence.csproj", "{1DFF3C8C-2254-405D-B700-446EFBE64C6B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "compose", "compose", "{309577FC-7112-4EBC-A894-1B0E6AC17BE0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "env", "env", "{B3B30297-DEAC-4E61-BF06-04AE9A197B35}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contracts", "src\BuildingBlocks\AerationSterilize.Contract\Contracts.csproj", "{AC25A824-A011-470F-AB04-2E20788BE7B3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AerationSterilize.Architecture.Tests", "tests\AerationSterilize.Architecture.Tests\AerationSterilize.Architecture.Tests.csproj", "{E406FAF0-BA8C-4560-973C-6C203348D8B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "src\BuildingBlocks\Infrastructure\Infrastructure.csproj", "{5BFCBA15-A354-4DF6-8551-471138E3CC48}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared", "src\BuildingBlocks\Shared\Shared.csproj", "{B2885DAC-C648-4449-9E2F-23B8AF7C6BBF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{723FECEE-79D1-49AB-ABDA-0248507C6B34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{723FECEE-79D1-49AB-ABDA-0248507C6B34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{723FECEE-79D1-49AB-ABDA-0248507C6B34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{723FECEE-79D1-49AB-ABDA-0248507C6B34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE4F54D5-F988-4FCA-95A4-6BF3BBE74AAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE4F54D5-F988-4FCA-95A4-6BF3BBE74AAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE4F54D5-F988-4FCA-95A4-6BF3BBE74AAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE4F54D5-F988-4FCA-95A4-6BF3BBE74AAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{948D47F5-9C85-4B46-9B3D-59F4D466C6A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{948D47F5-9C85-4B46-9B3D-59F4D466C6A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{948D47F5-9C85-4B46-9B3D-59F4D466C6A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{948D47F5-9C85-4B46-9B3D-59F4D466C6A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EDE24F7-9F3A-4304-B7A5-1CA760A918DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EDE24F7-9F3A-4304-B7A5-1CA760A918DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EDE24F7-9F3A-4304-B7A5-1CA760A918DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EDE24F7-9F3A-4304-B7A5-1CA760A918DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5BAB86D-B88A-47CC-9FAD-D8EDF2BD5D9D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5BAB86D-B88A-47CC-9FAD-D8EDF2BD5D9D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5BAB86D-B88A-47CC-9FAD-D8EDF2BD5D9D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5BAB86D-B88A-47CC-9FAD-D8EDF2BD5D9D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DFF3C8C-2254-405D-B700-446EFBE64C6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DFF3C8C-2254-405D-B700-446EFBE64C6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DFF3C8C-2254-405D-B700-446EFBE64C6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DFF3C8C-2254-405D-B700-446EFBE64C6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AC25A824-A011-470F-AB04-2E20788BE7B3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC25A824-A011-470F-AB04-2E20788BE7B3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC25A824-A011-470F-AB04-2E20788BE7B3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC25A824-A011-470F-AB04-2E20788BE7B3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E406FAF0-BA8C-4560-973C-6C203348D8B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E406FAF0-BA8C-4560-973C-6C203348D8B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E406FAF0-BA8C-4560-973C-6C203348D8B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E406FAF0-BA8C-4560-973C-6C203348D8B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5BFCBA15-A354-4DF6-8551-471138E3CC48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5BFCBA15-A354-4DF6-8551-471138E3CC48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5BFCBA15-A354-4DF6-8551-471138E3CC48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5BFCBA15-A354-4DF6-8551-471138E3CC48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2885DAC-C648-4449-9E2F-23B8AF7C6BBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2885DAC-C648-4449-9E2F-23B8AF7C6BBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2885DAC-C648-4449-9E2F-23B8AF7C6BBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2885DAC-C648-4449-9E2F-23B8AF7C6BBF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3898A256-9267-48F5-A339-B1219FF2A0E1} = {5B83D300-E0C1-4F26-A330-56C610C45909}
+		{DBFCCC6C-4BCC-479F-A3F3-F8D71E649D57} = {5B83D300-E0C1-4F26-A330-56C610C45909}
+		{EB04B11D-731E-496F-9175-EC41AD3D0F55} = {DBFCCC6C-4BCC-479F-A3F3-F8D71E649D57}
+		{723FECEE-79D1-49AB-ABDA-0248507C6B34} = {3898A256-9267-48F5-A339-B1219FF2A0E1}
+		{CE4F54D5-F988-4FCA-95A4-6BF3BBE74AAC} = {EB04B11D-731E-496F-9175-EC41AD3D0F55}
+		{948D47F5-9C85-4B46-9B3D-59F4D466C6A0} = {EB04B11D-731E-496F-9175-EC41AD3D0F55}
+		{8EDE24F7-9F3A-4304-B7A5-1CA760A918DA} = {EB04B11D-731E-496F-9175-EC41AD3D0F55}
+		{C5BAB86D-B88A-47CC-9FAD-D8EDF2BD5D9D} = {EB04B11D-731E-496F-9175-EC41AD3D0F55}
+		{1DFF3C8C-2254-405D-B700-446EFBE64C6B} = {EB04B11D-731E-496F-9175-EC41AD3D0F55}
+		{309577FC-7112-4EBC-A894-1B0E6AC17BE0} = {F2DA36A4-3EB6-4D41-86B7-4AB817C20366}
+		{B3B30297-DEAC-4E61-BF06-04AE9A197B35} = {F2DA36A4-3EB6-4D41-86B7-4AB817C20366}
+		{AC25A824-A011-470F-AB04-2E20788BE7B3} = {3898A256-9267-48F5-A339-B1219FF2A0E1}
+		{E406FAF0-BA8C-4560-973C-6C203348D8B6} = {A7BA3D97-D78F-4265-BB26-492098F66598}
+		{5BFCBA15-A354-4DF6-8551-471138E3CC48} = {3898A256-9267-48F5-A339-B1219FF2A0E1}
+		{B2885DAC-C648-4449-9E2F-23B8AF7C6BBF} = {3898A256-9267-48F5-A339-B1219FF2A0E1}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B4F307ED-95F0-408D-BD16-4F8D62A69DF2}
+	EndGlobalSection
+	GlobalSection(SubversionScc) = preSolution
+		Svn-Managed = True
+		Manager = AnkhSVN - Subversion Support for Visual Studio
+	EndGlobalSection
+EndGlobal

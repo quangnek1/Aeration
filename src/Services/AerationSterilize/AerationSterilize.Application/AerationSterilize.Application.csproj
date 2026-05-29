@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+	</PropertyGroup>
+	<ItemGroup>
+		<Folder Include="Abstractions\Message\" />
+		<Folder Include="Features\V1\DataPlan\EventHandlers\" />
+		<Folder Include="Features\V1\DataPlan\Queries\" />
+		<Folder Include="Features\V2\" />
+	</ItemGroup>
+	<ItemGroup>
+		<ProjectReference Include="..\..\..\BuildingBlocks\AerationSterilize.Contract\Contracts.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Common.Logging\Common.Logging.csproj" />
+		<ProjectReference Include="..\..\..\BuildingBlocks\Shared\Shared.csproj" />
+		<ProjectReference Include="..\AerationSterilize.Domain\AerationSterilize.Domain.csproj" />
+		<ProjectReference Include="..\AerationSterilize.Persistence\AerationSterilize.Persistence.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="FluentValidation" />
+		<PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+		<PackageReference Include="MediatR" />
+	</ItemGroup>
+
+</Project>

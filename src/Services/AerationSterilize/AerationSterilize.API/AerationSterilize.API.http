@@ -1,0 +1,6 @@
+@AerationSterilize.API_HostAddress = http://localhost:5290
+
+Post {{AerationSterilize.API_HostAddress}}/DataPlan/
+Accept: application/json
+
+###
